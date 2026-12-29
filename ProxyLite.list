@@ -8,6 +8,8 @@ DOMAIN-SUFFIX,osbeck.com
 
 # 域名关键字匹配
 DOMAIN-KEYWORD,dextool
+DOMAIN-KEYWORD,dexscreener
+DOMAIN-KEYWORD,pionex
 
 # IP段匹配
 IP-CIDR,142.171.133.131/32,no-resolve
